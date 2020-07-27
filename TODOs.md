@@ -1,0 +1,11 @@
+## Tasks / Features for v1.1-release
+- Remove Automapper
+- Identity Seeding (Roles and Default User)
+- ApplicationDb Seeding
+- Make a Solution Template for VS Marketplace
+- Cleaner CQRS
+- Healthchecks
+- Forgot Password / Reset Password Services
+- Maybe an Additional Dapper Infrastructure Layer?
+- Code Refactoring
+- Test Projects
